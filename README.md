@@ -2,110 +2,113 @@
 
 Your AI. Your Intelligence. Your Possibilities.
 
-AETHER AI is a modern AI-powered assistant designed to make conversations, coding, learning, and exploring information easier. Built with a clean and modern interface, AETHER AI aims to deliver a flexible and customizable AI experience.
+AETHER AI is a modern AI-powered assistant designed for conversations, coding, learning, and exploring information.
 
----
+Powered by Python HTTP hosting and a modern web interface.
 
-🚀 Overview
+🚀 Features
 
-AETHER AI is a personal AI assistant project focused on simplicity, flexibility, and performance.
-
-Connect your preferred AI model, configure your API key, and start interacting with artificial intelligence through one interface.
-
-✨ Features
-
-- 🤖 AI Chat — Interact with AI models through a conversational interface.
-- 🧠 Thinking Modes — Support for different AI reasoning modes, depending on model capabilities.
-- 💻 Web Development — Designed to assist with HTML, CSS, JavaScript, and programming tasks.
-- 🔑 Custom API Key — Configure your own API credentials.
-- 🔧 Custom Models — Choose an AI model supported by your API provider.
-- 🎨 Modern UI — Clean, modern, and user-friendly interface.
-- ⚡ Flexible Configuration — Customize your AI experience.
-
-Feature availability depends on the current implementation and selected AI provider.
+- 🤖 AI Chat
+- 🧠 Multiple Thinking Modes
+- 💻 Web Development Assistance
+- 🔑 Custom API Key
+- 🔧 Custom AI Models
+- 🎨 Modern User Interface
+- 🌐 Python HTTP Hosting
+- 📱 Responsive Design
 
 🛠️ Technology Stack
 
-Technology| Purpose
-HTML5| Application structure
-CSS3| Styling and interface
-JavaScript| Application logic
-Python / Flask| Optional local web hosting
-OpenRouter API| AI model connectivity
+- HTML5
+- CSS3
+- JavaScript
+- Python
+- Flask
+- OpenRouter API (optional)
+
+📁 Project Structure
+
+AETHER-AI/
+│
+├── AETHER-AI.html
+├── server.py
+├── requirements.txt
+│
+└── README.md
+
+📋 Requirements
+
+- Python 3.9+
+- Modern web browser
+- Internet connection for online AI services
+- AI API key (depending on provider)
 
 📦 Installation
 
-1. Clone the Repository
+1. Clone Repository
 
 git clone https://github.com/YOUR-USERNAME/AETHER-AI.git
 
-2. Open the Project
-
-Navigate to the project directory:
+2. Enter Project Directory
 
 cd AETHER-AI
 
-3. Run Locally
+3. Install Dependencies
 
-You can open the HTML file directly in your browser.
+pip install -r requirements.txt
 
-Alternatively, if the project uses Flask:
+4. Run AETHER AI
 
-pip install flask
 python server.py
 
-Then open:
+5. Open in Browser
 
-http://127.0.0.1:5000
+Visit:
+
+http://127.0.0.1:6300
+
+Enjoy using AETHER AI!
+
+🌐 Network Access
+
+Want to access AETHER AI from another device on the same Wi-Fi?
+
+1. Start the server.
+2. Find your hosting device's local IP address.
+3. Open this URL on another device:
+
+http://YOUR-LOCAL-IP:6300
+
+Example:
+
+http://192.168.1.10:6300
+
+Both devices must be connected to the same network.
 
 🔑 API Configuration
 
-AETHER AI may require an API key to communicate with AI models.
+AETHER AI supports connecting to compatible AI providers.
 
-If using OpenRouter:
+For OpenRouter:
 
 1. Visit https://openrouter.ai/
 2. Create an account.
 3. Generate an API key.
 4. Open AETHER AI settings.
 5. Enter your API key.
-6. Select a supported model.
+6. Select your preferred model.
 
-Security Notice: Never publish your private API key in a public GitHub repository.
+Security: Never publish private API keys in a public repository.
 
-📱 Compatibility
+🔮 Future Development
 
-AETHER AI is intended to work with modern web browsers.
-
-- Android
-- Windows
-- Linux
-- macOS
-
-Compatibility depends on browser support and the configured AI provider.
-
-🔮 Future Plans
-
-Potential improvements for future versions:
-
-- [ ] More AI models.
-- [ ] Improved reasoning capabilities.
-- [ ] Better code generation.
-- [ ] Image understanding.
-- [ ] Web search integration.
-- [ ] Chat history management.
-- [ ] UI customization.
-- [ ] Performance optimizations.
-
-📸 Screenshots
-
-Screenshots of AETHER AI will be added here.
-
-Coming Soon...
-
-📄 License
-
-Choose a license before distributing this project publicly.
+- [ ] More AI models
+- [ ] Improved reasoning capabilities
+- [ ] Web search integration
+- [ ] Image understanding
+- [ ] Chat history management
+- [ ] Custom themes
+- [ ] Performance improvements
 
 ---
 
@@ -113,5 +116,5 @@ Choose a license before distributing this project publicly.
   <b>AETHER AI</b><br>
   Your AI. Your Intelligence. Your Possibilities.
   <br><br>
-  Made with ❤️ and code.
+  Made with ❤️ and Python.
 </p>
