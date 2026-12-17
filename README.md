@@ -47,7 +47,7 @@ AETHER-AI/
 
 1. Clone Repository
 
-git clone https://github.com/YOUR-USERNAME/AETHER-AI.git
+git clone https://github.com/distaganteng9-ctrl/AETHER-AI.git
 
 2. Enter Project Directory
 
